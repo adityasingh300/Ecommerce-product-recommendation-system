@@ -1,0 +1,25 @@
+# Dataset directories & large raw files
+datasets/
+data/
+*.csv
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Environments & IDE
+.env
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+*.log
